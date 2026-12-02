@@ -26,15 +26,26 @@ of `s` to get exactly `t`. Use every character exactly once.
 ## My notes
 
 **Edge cases:**
+1. different lengths -> return false directly
+2. Both empty -> Considered an anagram
+3. Same runes/characters but different frequencies
+4. spaces are counted as a character
+5. Uppercase and lowercase are considered different
 
 **Brute-force approach and its cost:**
+I haven't really thought of a brute force approach. I thought of using a hash map directly
 
 **Final approach:**
+Create a hash map and loop through the first string and push the frequencies of each character. Then loop through the second string and subtract the frequencies. Finally do a loop on the map, if any frequency is more than 0, then it not an anagram, otherwise, return true.
 
 **Time complexity:**
+O(n)
 
 **Space complexity:**
+O(n)
 
 **What I learned (pattern or Go):**
+Not much. It was just good practice to start getting my problem solving skills back after a long stop
 
 **Hints used / solve again?**
+Nothing. Just searched how to convert a string to rune slice

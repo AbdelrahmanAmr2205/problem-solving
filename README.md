@@ -14,7 +14,7 @@ the last problem or two usually need more thought.
 Trade memory for speed: counting, lookups, mappings.
 **Go focus:** maps, the `value, ok` idiom, `range`, bytes vs runes
 
-- [ ] Valid Anagram (242)
+- [x] Valid Anagram (242)
 - [ ] First Unique Character in a String (387)
 - [ ] Two Sum (1)
 - [ ] Isomorphic Strings (205)
