@@ -15,7 +15,7 @@ Trade memory for speed: counting, lookups, mappings.
 **Go focus:** maps, the `value, ok` idiom, `range`, bytes vs runes
 
 - [x] Valid Anagram (242)
-- [ ] First Unique Character in a String (387)
+- [x] First Unique Character in a String (387)
 - [ ] Two Sum (1)
 - [ ] Isomorphic Strings (205)
 - [ ] Majority Element (169)
