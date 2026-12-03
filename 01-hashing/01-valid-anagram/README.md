@@ -45,7 +45,7 @@ O(n)
 O(n)
 
 **What I learned (pattern or Go):**
-Not much. It was just good practice to start getting my problem solving skills back after a long stop
+Bytes vs Runes. range on strings gives runes directly.
 
 **Hints used / solve again?**
 Nothing. Just searched how to convert a string to rune slice
