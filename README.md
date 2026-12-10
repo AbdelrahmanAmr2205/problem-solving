@@ -18,7 +18,7 @@ Trade memory for speed: counting, lookups, mappings.
 - [x] First Unique Character in a String (387)
 - [x] Two Sum (1)
 - [x] Isomorphic Strings (205)
-- [ ] Majority Element (169)
+- [x] Majority Element (169)
 
 ### 2. Two pointers
 Use two indices to avoid nested loops or extra memory.
