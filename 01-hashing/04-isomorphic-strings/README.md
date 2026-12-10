@@ -28,6 +28,8 @@ When you replace a character:
 ## My notes
 
 **Edge cases:**
+1. Empty strings -> return true
+2. 
 
 **Brute-force approach and its cost:**
 

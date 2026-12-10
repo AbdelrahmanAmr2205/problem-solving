@@ -17,7 +17,7 @@ Trade memory for speed: counting, lookups, mappings.
 - [x] Valid Anagram (242)
 - [x] First Unique Character in a String (387)
 - [x] Two Sum (1)
-- [ ] Isomorphic Strings (205)
+- [x] Isomorphic Strings (205)
 - [ ] Majority Element (169)
 
 ### 2. Two pointers
