@@ -25,7 +25,7 @@ Use two indices to avoid nested loops or extra memory.
 **Go focus:** slices, changing a slice in place, `len` vs `cap`, swapping values
 
 - [x] Valid Palindrome (125)
-- [ ] Move Zeroes (283)
+- [x] Move Zeroes (283)
 - [ ] Remove Duplicates from Sorted Array (26)
 - [ ] Squares of a Sorted Array (977)
 - [ ] Merge Sorted Array (88)
