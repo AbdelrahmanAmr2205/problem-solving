@@ -6,11 +6,11 @@ func RemoveDuplicates(nums []int) int {
 	if len(nums) == 0 {
 		return 0
 	}
-	left, right := 0, 1
-	for ; right < len(nums); right++ {
+	left := 0
+	for right := 1; right < len(nums); right++ {
 		if nums[left] != nums[right] {
 			left++
-			nums[left], nums[right] = nums[right], nums[left]
+			nums[left] = nums[right]
 		}
 	}
 	return left + 1
