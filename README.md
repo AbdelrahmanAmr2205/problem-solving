@@ -27,7 +27,7 @@ Use two indices to avoid nested loops or extra memory.
 - [x] Valid Palindrome (125)
 - [x] Move Zeroes (283)
 - [x] Remove Duplicates from Sorted Array (26)
-- [ ] Squares of a Sorted Array (977)
+- [x] Squares of a Sorted Array (977)
 - [ ] Merge Sorted Array (88)
 
 ### 3. Sliding window and prefix sums
